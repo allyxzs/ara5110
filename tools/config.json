@@ -1,0 +1,33 @@
+{
+ "n": 5110,
+ "name": "Digital Strategy Games Planner",
+ "function": "Local digital strategy games planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#80ffdb",
+ "layout": "map",
+ "port": 51100,
+ "defaults": [
+  24.0,
+  6.0,
+  1.0,
+  8.0
+ ],
+ "result": [
+  18.0,
+  2.25,
+  14.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned strategy matches",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 28 h64 v64 H28 Z M28 49 h64 M28 70 h64 M49 28 v64 M70 28 v64\" fill=\"none\" stroke=\"#80ffdb\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"38\" r=\"6\" fill=\"#80ffdb\"/><path d=\"M80 60 l8 8 M88 60 l-8 8\" stroke=\"#80ffdb\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
