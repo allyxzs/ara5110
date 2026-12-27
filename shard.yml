@@ -1,0 +1,10 @@
+name: ara5110
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Digital Strategy Games Planner — Local digital strategy games planner with goals, tasks, deadlines and on-device reminders (ARA 5110, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5110:
+    main: src/main.cr
